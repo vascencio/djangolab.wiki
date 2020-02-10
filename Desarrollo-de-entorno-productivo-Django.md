@@ -4,13 +4,14 @@
 
 ### Pre-requistios:
 
-1- Cuenta de AWS.
-2- Instancia de EC2 con Ubuntu 18.04 
-3- Acceso via SSH a la instancia EC2.
+1. Cuenta de AWS.
+2. Instancia de EC2 con Ubuntu 18.04
+3. Acceso via SSH a la instancia EC2. 
+
 
 ### Pasos a seguir:
 
-1- En la instancia EC2 con el usuario default (ubuntu) para AWS. 
+1. En la instancia EC2 con el usuario default (ubuntu) para AWS. 
 
 En el directorio de inicio por defecto
 
