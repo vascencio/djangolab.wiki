@@ -1,4 +1,4 @@
-**# Configurar servidor productivo para Django **
+# Configurar servidor productivo para Django
 
 ## Este tutorial esta destinado para el despliegue de Django con NGinx - Uwsgi en un entorno de una maquina virtual en Ubuntu linux 18.04.
 
